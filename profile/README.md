@@ -8,12 +8,12 @@
 
 We are [Eyevinn Technology](https://www.eyevinn.se?utm_source=github&utm_medium=readme&utm_campaign=org), a video and streaming specialist firm based in Stockholm. We build and share open source tools for media engineers working with HLS, MPEG-DASH, WebRTC, SRT, FAST channels, player analytics, and related technologies.
 
-Everything here is free to use, fork, and self-host. If you want to skip the infrastructure management, most of our tools are also available as hosted services on [Open Source Cloud](https://www.osaas.io?utm_source=github&utm_medium=readme&utm_campaign=org). Zero lock-in, cancel anytime.
+Everything here is free to use, fork, and self-host. If you want to skip the infrastructure management, most of our tools are also available as hosted services on [Liivo Cloud](https://www.liivo.ai/?utm_source=github&utm_medium=readme&utm_campaign=org). Zero lock-in, cancel anytime.
 
 Read our blogs and articles here:
 - [Developer blogs](https://dev.to/video)
 - [Medium](https://eyevinntechnology.medium.com)
-- [OSC blog](https://www.osaas.io/blog?utm_source=github&utm_medium=readme&utm_campaign=org)
+- [Liivo Cloud news](https://www.liivo.ai/news.html)
 - [LinkedIn](https://www.linkedin.com/company/eyevinn/)
 
 Questions? Open an issue in the relevant repo or reach out at info@eyevinn.se
